@@ -13,7 +13,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+TeX          7 hrs 38 mins         ███████████▓░░░░░░░░░░░░░   46.55 %
+Markdown     3 hrs 10 mins         █████░░░░░░░░░░░░░░░░░░░░   19.39 %
+Python       3 hrs 3 mins          ████▓░░░░░░░░░░░░░░░░░░░░   18.60 %
+JavaScript   1 hr 21 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.29 %
+BibTeX       22 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.24 %
 ```
 
 <!--END_SECTION:waka-->
